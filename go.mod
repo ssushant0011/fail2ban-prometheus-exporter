@@ -1,6 +1,6 @@
 module gitlab.com/hctrdev/fail2ban-prometheus-exporter
 
-go 1.24
+go 1.25
 
 require (
 	github.com/alecthomas/kong v1.10.0
@@ -13,7 +13,7 @@ require (
 	github.com/aristanetworks/gomap v0.0.0-20240919214256-2b26376628e1 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/prometheus/client_model v0.6.1 // indirect
 	github.com/prometheus/common v0.63.0 // indirect
